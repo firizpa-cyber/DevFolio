@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#00b4d8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="128" height="128" rx="16" fill="#0a0a1a"/>
+  <!-- Subtle border glow -->
+  <rect width="126" height="126" x="1" y="1" rx="15" fill="none" stroke="url(#neonGrad)" stroke-width="1.5" opacity="0.4"/>
+  <!-- DF text with glow -->
+  <text x="64" y="82" text-anchor="middle" font-family="'Courier New', monospace" font-weight="bold" font-size="58" fill="url(#neonGrad)" filter="url(#glow)">DF</text>
+  <!-- Decorative code brackets -->
+  <text x="64" y="112" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#00f5d4" opacity="0.5">&lt;/&gt;</text>
+</svg>
